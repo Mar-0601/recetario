@@ -9,9 +9,11 @@ const busqueda = ref('')
 const categoriaSeleccionada = ref('Todas')
 const dificultadSeleccionada = ref('Todas')
 const soloFavoritas = ref(false)
+
 const favoritas = ref(
   JSON.parse(localStorage.getItem('favoritas')) || []
 )
+
 const recetaSeleccionada = ref(null)
 const raciones = ref(2)
 
@@ -54,7 +56,15 @@ function alternarFavorita(id) {
   } else {
     favoritas.value.push(id)
   }
+
   localStorage.setItem('favoritas', JSON.stringify(favoritas.value))
+}
+
+function limpiarFiltros() {
+  busqueda.value = ''
+  categoriaSeleccionada.value = 'Todas'
+  dificultadSeleccionada.value = 'Todas'
+  soloFavoritas.value = false
 }
 
 function abrirModal(receta) {
@@ -76,11 +86,13 @@ function cerrarModal() {
         <h1 class="mb-2 text-4xl font-bold text-orange-600">
           Mi Recetario
         </h1>
+
         <p class="text-gray-600">
           Descubre recetas deliciosas para cada ocasión
         </p>
       </header>
 
+      <!-- Buscador y filtros -->
       <section class="mb-8 space-y-5 rounded-2xl bg-white p-5 shadow-sm">
 
         <input
@@ -90,6 +102,7 @@ function cerrarModal() {
           class="w-full rounded-lg border border-gray-300 p-3 outline-none focus:border-orange-500"
         />
 
+        <!-- Categorías -->
         <div class="flex flex-wrap gap-2">
           <button
             v-for="categoria in categorias"
@@ -104,6 +117,7 @@ function cerrarModal() {
           </button>
         </div>
 
+        <!-- Dificultad y favoritas -->
         <div class="flex flex-wrap items-center justify-between gap-4">
 
           <select
@@ -123,16 +137,27 @@ function cerrarModal() {
               ? 'bg-red-500 text-white'
               : 'bg-red-100 text-red-600'"
           >
-            ♥ {{ soloFavoritas ? 'Ver todas' : 'Ver favoritas' }} ({{ favoritas.length }})
+            ♥ {{ soloFavoritas ? 'Ver todas' : 'Ver favoritas' }}
+            ({{ favoritas.length }})
           </button>
 
         </div>
+
+        <!-- Limpiar filtros -->
+        <button
+          @click="limpiarFiltros"
+          class="rounded-lg bg-gray-100 px-4 py-2 text-sm font-semibold text-gray-700 transition hover:bg-gray-200"
+        >
+          Limpiar filtros
+        </button>
+
       </section>
 
       <p class="mb-4 text-gray-600">
         {{ recetasFiltradas.length }} recetas encontradas
       </p>
 
+      <!-- Listado de recetas -->
       <section
         v-if="recetasFiltradas.length"
         class="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3"
@@ -153,11 +178,13 @@ function cerrarModal() {
 
     </div>
 
+    <!-- Modal de detalles -->
     <Teleport to="body">
       <Modal
         v-if="recetaSeleccionada"
         @cerrar="cerrarModal"
       >
+
         <template #titulo>
           {{ recetaSeleccionada.nombre }}
         </template>
@@ -173,6 +200,7 @@ function cerrarModal() {
           {{ recetaSeleccionada.dificultad }}
         </p>
 
+        <!-- Raciones -->
         <div class="mb-5">
           <label class="mb-2 block font-semibold">
             Número de raciones:
@@ -186,6 +214,7 @@ function cerrarModal() {
           />
         </div>
 
+        <!-- Ingredientes -->
         <h3 class="mb-3 text-lg font-bold text-orange-600">
           Ingredientes
         </h3>
@@ -201,6 +230,7 @@ function cerrarModal() {
           </li>
         </ul>
 
+        <!-- Preparación -->
         <h3 class="mb-3 text-lg font-bold text-orange-600">
           Preparación
         </h3>
@@ -219,3 +249,4 @@ function cerrarModal() {
 
   </main>
 </template>
+
