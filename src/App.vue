@@ -123,7 +123,7 @@ function cerrarModal() {
               ? 'bg-red-500 text-white'
               : 'bg-red-100 text-red-600'"
           >
-            ♥ {{ soloFavoritas ? 'Ver todas' : 'Ver favoritas' }}
+            ♥ {{ soloFavoritas ? 'Ver todas' : 'Ver favoritas' }} ({{ favoritas.length }})
           </button>
 
         </div>
