@@ -88,7 +88,7 @@ function cerrarModal() {
         </h1>
 
         <p class="text-gray-600">
-          Descubre recetas deliciosas para cada ocasión
+          Tu recetario personal
         </p>
       </header>
 
