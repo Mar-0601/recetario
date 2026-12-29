@@ -1,0 +1,252 @@
+
+[
+  {
+    "id": 1,
+    "nombre": "Tortilla de patatas",
+    "imagen": "https://images.unsplash.com/photo-1513442542250-854d436a73f2?w=600",
+    "categoria": "Principal",
+    "tiempo": 35,
+    "dificultad": "Fácil",
+    "ingredientes": [
+      { "nombre": "Patatas", "cantidad": 300, "unidad": "g" },
+      { "nombre": "Huevos", "cantidad": 3, "unidad": "unidades" },
+      { "nombre": "Cebolla", "cantidad": 100, "unidad": "g" },
+      { "nombre": "Aceite de oliva", "cantidad": 50, "unidad": "ml" }
+    ],
+    "pasos": [
+      "Pelar y cortar las patatas en láminas finas.",
+      "Freír las patatas y la cebolla a fuego medio.",
+      "Batir los huevos y mezclarlos con las patatas.",
+      "Cuajar la tortilla por ambos lados en una sartén."
+    ]
+  },
+  {
+    "id": 2,
+    "nombre": "Ensalada César",
+    "imagen": "https://images.unsplash.com/photo-1550304943-4f24f54ddde9?w=600",
+    "categoria": "Ensaladas",
+    "tiempo": 20,
+    "dificultad": "Fácil",
+    "ingredientes": [
+      { "nombre": "Lechuga", "cantidad": 150, "unidad": "g" },
+      { "nombre": "Pollo", "cantidad": 200, "unidad": "g" },
+      { "nombre": "Picatostes", "cantidad": 50, "unidad": "g" },
+      { "nombre": "Queso parmesano", "cantidad": 30, "unidad": "g" },
+      { "nombre": "Salsa César", "cantidad": 40, "unidad": "ml" }
+    ],
+    "pasos": [
+      "Lavar y cortar la lechuga.",
+      "Cocinar el pollo a la plancha y cortarlo en tiras.",
+      "Añadir los picatostes y el parmesano.",
+      "Incorporar la salsa César y mezclar."
+    ]
+  },
+  {
+    "id": 3,
+    "nombre": "Espaguetis a la carbonara",
+    "imagen": "https://images.unsplash.com/photo-1612874742237-6526221588e3?w=600",
+    "categoria": "Pasta",
+    "tiempo": 25,
+    "dificultad": "Media",
+    "ingredientes": [
+      { "nombre": "Espaguetis", "cantidad": 200, "unidad": "g" },
+      { "nombre": "Bacon", "cantidad": 100, "unidad": "g" },
+      { "nombre": "Huevos", "cantidad": 2, "unidad": "unidades" },
+      { "nombre": "Queso parmesano", "cantidad": 50, "unidad": "g" }
+    ],
+    "pasos": [
+      "Cocer los espaguetis en agua con sal.",
+      "Dorar el bacon en una sartén.",
+      "Mezclar los huevos con el queso.",
+      "Combinar la pasta caliente con el bacon y la mezcla de huevo fuera del fuego."
+    ]
+  },
+  {
+    "id": 4,
+    "nombre": "Gazpacho andaluz",
+    "imagen": "https://images.unsplash.com/photo-1547592180-85f173990554?w=600",
+    "categoria": "Entrantes",
+    "tiempo": 15,
+    "dificultad": "Fácil",
+    "ingredientes": [
+      { "nombre": "Tomates", "cantidad": 500, "unidad": "g" },
+      { "nombre": "Pepino", "cantidad": 100, "unidad": "g" },
+      { "nombre": "Pimiento verde", "cantidad": 50, "unidad": "g" },
+      { "nombre": "Aceite de oliva", "cantidad": 30, "unidad": "ml" },
+      { "nombre": "Vinagre", "cantidad": 15, "unidad": "ml" }
+    ],
+    "pasos": [
+      "Lavar y trocear las verduras.",
+      "Introducir todos los ingredientes en una batidora.",
+      "Triturar hasta conseguir una textura fina.",
+      "Refrigerar antes de servir."
+    ]
+  },
+  {
+    "id": 5,
+    "nombre": "Lasaña de carne",
+    "imagen": "https://images.unsplash.com/photo-1574894709920-11b28e7367e3?w=600",
+    "categoria": "Pasta",
+    "tiempo": 60,
+    "dificultad": "Difícil",
+    "ingredientes": [
+      { "nombre": "Placas de lasaña", "cantidad": 200, "unidad": "g" },
+      { "nombre": "Carne picada", "cantidad": 300, "unidad": "g" },
+      { "nombre": "Tomate triturado", "cantidad": 200, "unidad": "g" },
+      { "nombre": "Bechamel", "cantidad": 250, "unidad": "ml" },
+      { "nombre": "Queso rallado", "cantidad": 100, "unidad": "g" }
+    ],
+    "pasos": [
+      "Preparar la salsa de carne con tomate.",
+      "Cocer las placas de lasaña si es necesario.",
+      "Montar capas alternas de pasta, carne y bechamel.",
+      "Cubrir con queso y hornear hasta gratinar."
+    ]
+  },
+  {
+    "id": 6,
+    "nombre": "Crema de calabaza",
+    "imagen": "https://images.unsplash.com/photo-1476718406336-bb5a9690ee2a?w=600",
+    "categoria": "Entrantes",
+    "tiempo": 30,
+    "dificultad": "Fácil",
+    "ingredientes": [
+      { "nombre": "Calabaza", "cantidad": 400, "unidad": "g" },
+      { "nombre": "Patata", "cantidad": 150, "unidad": "g" },
+      { "nombre": "Cebolla", "cantidad": 80, "unidad": "g" },
+      { "nombre": "Caldo de verduras", "cantidad": 400, "unidad": "ml" },
+      { "nombre": "Nata", "cantidad": 50, "unidad": "ml" }
+    ],
+    "pasos": [
+      "Pelar y trocear las verduras.",
+      "Cocerlas con el caldo hasta que estén tiernas.",
+      "Triturar hasta conseguir una crema.",
+      "Añadir la nata y mezclar."
+    ]
+  },
+  {
+    "id": 7,
+    "nombre": "Pollo al horno",
+    "imagen": "https://images.unsplash.com/photo-1598103442097-8b74394b95c6?w=600",
+    "categoria": "Principal",
+    "tiempo": 55,
+    "dificultad": "Media",
+    "ingredientes": [
+      { "nombre": "Pollo", "cantidad": 500, "unidad": "g" },
+      { "nombre": "Patatas", "cantidad": 300, "unidad": "g" },
+      { "nombre": "Limón", "cantidad": 1, "unidad": "unidad" },
+      { "nombre": "Aceite de oliva", "cantidad": 30, "unidad": "ml" },
+      { "nombre": "Ajo", "cantidad": 2, "unidad": "dientes" }
+    ],
+    "pasos": [
+      "Precalentar el horno a 200 grados.",
+      "Colocar el pollo y las patatas en una bandeja.",
+      "Añadir el ajo, el limón y el aceite.",
+      "Hornear hasta que el pollo esté bien cocinado."
+    ]
+  },
+  {
+    "id": 8,
+    "nombre": "Brownie de chocolate",
+    "imagen": "https://images.unsplash.com/photo-1606313564200-e75d5e30476c?w=600",
+    "categoria": "Postres",
+    "tiempo": 40,
+    "dificultad": "Media",
+    "ingredientes": [
+      { "nombre": "Chocolate negro", "cantidad": 150, "unidad": "g" },
+      { "nombre": "Mantequilla", "cantidad": 100, "unidad": "g" },
+      { "nombre": "Azúcar", "cantidad": 120, "unidad": "g" },
+      { "nombre": "Huevos", "cantidad": 2, "unidad": "unidades" },
+      { "nombre": "Harina", "cantidad": 80, "unidad": "g" }
+    ],
+    "pasos": [
+      "Fundir el chocolate junto con la mantequilla.",
+      "Batir los huevos con el azúcar.",
+      "Incorporar el chocolate y la harina.",
+      "Hornear a 180 grados durante unos 25 minutos."
+    ]
+  },
+  {
+    "id": 9,
+    "nombre": "Arroz con verduras",
+    "imagen": "https://images.unsplash.com/photo-1512058564366-18510be2db19?w=600",
+    "categoria": "Principal",
+    "tiempo": 35,
+    "dificultad": "Media",
+    "ingredientes": [
+      { "nombre": "Arroz", "cantidad": 200, "unidad": "g" },
+      { "nombre": "Pimiento", "cantidad": 100, "unidad": "g" },
+      { "nombre": "Zanahoria", "cantidad": 80, "unidad": "g" },
+      { "nombre": "Guisantes", "cantidad": 50, "unidad": "g" },
+      { "nombre": "Caldo de verduras", "cantidad": 500, "unidad": "ml" }
+    ],
+    "pasos": [
+      "Lavar y cortar las verduras.",
+      "Sofreír las verduras en una paellera.",
+      "Añadir el arroz y el caldo.",
+      "Cocinar hasta que el arroz esté en su punto."
+    ]
+  },
+  {
+    "id": 10,
+    "nombre": "Tarta de queso",
+    "imagen": "https://images.unsplash.com/photo-1533134242443-d4fd215305ad?w=600",
+    "categoria": "Postres",
+    "tiempo": 50,
+    "dificultad": "Difícil",
+    "ingredientes": [
+      { "nombre": "Queso crema", "cantidad": 300, "unidad": "g" },
+      { "nombre": "Nata", "cantidad": 200, "unidad": "ml" },
+      { "nombre": "Azúcar", "cantidad": 100, "unidad": "g" },
+      { "nombre": "Huevos", "cantidad": 2, "unidad": "unidades" },
+      { "nombre": "Galletas", "cantidad": 100, "unidad": "g" }
+    ],
+    "pasos": [
+      "Triturar las galletas y preparar la base.",
+      "Mezclar el queso, la nata, el azúcar y los huevos.",
+      "Verter la mezcla sobre la base.",
+      "Hornear y dejar enfriar antes de servir."
+    ]
+  },
+  {
+    "id": 11,
+    "nombre": "Hummus casero",
+    "imagen": "https://images.unsplash.com/photo-1577805947697-89e18249d767?w=600",
+    "categoria": "Entrantes",
+    "tiempo": 10,
+    "dificultad": "Fácil",
+    "ingredientes": [
+      { "nombre": "Garbanzos cocidos", "cantidad": 250, "unidad": "g" },
+      { "nombre": "Tahini", "cantidad": 30, "unidad": "g" },
+      { "nombre": "Limón", "cantidad": 1, "unidad": "unidad" },
+      { "nombre": "Aceite de oliva", "cantidad": 20, "unidad": "ml" },
+      { "nombre": "Ajo", "cantidad": 1, "unidad": "diente" }
+    ],
+    "pasos": [
+      "Escurrir los garbanzos.",
+      "Introducir todos los ingredientes en una batidora.",
+      "Triturar hasta obtener una crema homogénea.",
+      "Servir con un poco de aceite de oliva."
+    ]
+  },
+  {
+    "id": 12,
+    "nombre": "Tostadas con aguacate",
+    "imagen": "https://images.unsplash.com/photo-1525351484163-7529414344d8?w=600",
+    "categoria": "Desayunos",
+    "tiempo": 10,
+    "dificultad": "Fácil",
+    "ingredientes": [
+      { "nombre": "Pan", "cantidad": 2, "unidad": "rebanadas" },
+      { "nombre": "Aguacate", "cantidad": 1, "unidad": "unidad" },
+      { "nombre": "Tomate", "cantidad": 1, "unidad": "unidad" },
+      { "nombre": "Aceite de oliva", "cantidad": 10, "unidad": "ml" }
+    ],
+    "pasos": [
+      "Tostar las rebanadas de pan.",
+      "Aplastar el aguacate con un tenedor.",
+      "Cortar el tomate en rodajas.",
+      "Colocar el aguacate y el tomate sobre el pan y añadir aceite."
+    ]
+  }
+]
